@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://b2b-bnb.com/sitemap.xml
