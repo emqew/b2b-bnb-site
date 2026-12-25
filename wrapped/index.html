@@ -54,7 +54,7 @@ h2{font-size:1.5rem;margin-bottom:1.1rem}
 h3{font:700 1.125rem/1.3 "DM Sans",system-ui,sans-serif;margin-bottom:.35rem}
 .how p{max-width:38rem;margin-bottom:1rem}
 .how .small{margin:1.75rem 0 0;font-size:.9375rem}
-.how #help{margin:.75rem 0 0}
+#help{margin-top:.35rem;font-size:.9375rem}#help p{margin:.1rem 0 .5rem}summary{cursor:pointer;padding:.65rem 0;text-decoration:underline;text-underline-offset:.2em;width:fit-content}summary::marker{color:var(--red)}
 .how .privacy{max-width:none;margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid #cfc9bd}
 ol{padding-left:1.35rem;display:grid;gap:.9rem;max-width:38rem}
 li{padding-left:.35rem}
@@ -85,8 +85,9 @@ h1 span{display:block;white-space:nowrap}h1 b{color:var(--nude)}
 <h2>How it works</h2>
 <ol>
 <li>Download the Wrapped file.
-<div><a class="btn" id="get" href="https://github.com/emqew/unofficial-linkedin-wrapped/blob/main/Unofficial-LinkedIn-Wrapped.md">Download the Wrapped file<svg class="ar" viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 7.5 6 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-<p class="small" id="help">If nothing downloads, <a href="https://github.com/emqew/unofficial-linkedin-wrapped/blob/main/Unofficial-LinkedIn-Wrapped.md">open the file on GitHub</a>, tap the three dots just above the text and choose Download. On a computer, it's the download arrow in the same spot.</p></li>
+<div><a class="btn" id="get" href="https://github.com/emqew/unofficial-linkedin-wrapped/blob/main/Unofficial-LinkedIn-Wrapped.md">Download the file<svg class="ar" viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 7.5 6 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+<details id="help"><summary>Nothing downloaded? Try this</summary>
+<p><a href="https://github.com/emqew/unofficial-linkedin-wrapped/blob/main/Unofficial-LinkedIn-Wrapped.md">Open the file on GitHub</a>, tap the three dots just above the text and choose Download. On a computer, it's the download arrow in the same spot.</p></details></li>
 <li>Attach it to a new chat in Claude or ChatGPT and ask "What's my Wrapped?"</li>
 <li>Choose your version and who tells you. It'll show you where to get your data.</li>
 </ol>
