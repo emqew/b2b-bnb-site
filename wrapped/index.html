@@ -62,7 +62,16 @@ li::marker{font-family:Lora,Georgia,serif;font-weight:700;color:var(--red)}
 li .btn{margin-top:.6rem}
 @media(min-width:48rem){.two>div+div{border-left:1px solid #cfc9bd;padding-left:2.5rem}.two{gap:2.5rem}}
 @media(min-width:48rem){.two{grid-template-columns:1fr 1fr;gap:4rem}.two>div{display:flex;flex-direction:column;align-items:flex-start}.two .btn{margin-top:auto}}
-footer{color:var(--ivory);padding:1.75rem var(--pad);font-size:.9375rem;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center}
+@font-face{font-family:Caveat;src:url(fonts/caveat-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+footer{color:var(--ivory);padding:2.25rem var(--pad) 2rem;font-size:1rem}
+.sp{font-size:.8em;opacity:.8}
+.oops{margin-top:1.5rem}
+.fix{position:relative;display:inline-block}
+del{position:relative;display:inline-block;text-decoration:none}
+del svg{position:absolute;left:-.2rem;top:.32em;width:calc(100% + .4rem);height:.95em;color:var(--nude);overflow:visible}
+ins{position:absolute;left:.1rem;bottom:calc(100% - .5rem);font:700 1.55rem/1 Caveat,cursive;color:var(--nude);text-decoration:none;transform:rotate(-5deg);transform-origin:0 100%;white-space:nowrap}
+footer nav{margin-top:1.25rem;display:grid;justify-items:start}
+@media(min-width:48rem){footer nav{display:flex}footer nav a+a::before{content:"·";display:inline-block;padding:0 .75rem}}
 footer a{display:inline-block;padding:.6rem 0}
 @media(max-width:47.99rem){.how{padding-bottom:0}.data{background:var(--nude);margin:2.5rem calc(var(--pad)*-1) 0;padding:2.25rem var(--pad) 2.5rem}.next{margin-top:0}.how .privacy{border-color:#c99a83}}
 h1 span{display:block;white-space:nowrap}h1 b{color:var(--nude)}
@@ -103,7 +112,11 @@ h1 span{display:block;white-space:nowrap}h1 b{color:var(--nude)}
 </div>
 </section>
 </main>
-<footer><span>Made by Marcela Quintela. Not affiliated with LinkedIn.</span><span><a href="https://www.linkedin.com/in/marcelaquintela" target="_blank" rel="noopener">LinkedIn</a>&emsp;<a href="https://newsletter.b2b-bnb.com">Newsletter</a>&emsp;<a href="https://github.com/emqew/unofficial-linkedin-wrapped">GitHub</a></span></footer>
+<footer>
+<p>Made <span class="sp">✨</span> just for fun <span class="sp">✨</span> by Marcela Quintela.</p>
+<p class="oops"><span class="fix"><del>Sadly<svg viewBox="0 0 60 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 8.6C9 6.2 17 8.9 26 7.1S43 4.6 59 5.9M57 6.3C44 7.6 33 7.2 21 9.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></del> <ins>Obviously</ins></span> not affiliated with LinkedIn.</p>
+<nav aria-label="Links"><a href="https://www.linkedin.com/in/marcelaquintela" target="_blank" rel="noopener">Let's connect on LinkedIn</a><a href="https://newsletter.b2b-bnb.com">Explore my B2B social newsletter</a><a href="https://github.com/emqew/unofficial-linkedin-wrapped">Peek at my GitHub</a></nav>
+</footer>
 <script>
 // Always downloads the latest version from GitHub. If that fails, the link opens the file on GitHub instead.
 document.getElementById('get').addEventListener('click',async e=>{
