@@ -37,12 +37,11 @@ h1{font-size:clamp(1.75rem,2.7vw,2.4rem);max-width:22ch;margin-bottom:1rem}
 .text{font-size:clamp(1.125rem,1.8vw,1.3rem);max-width:36rem;margin-bottom:1.75rem}
 .btn{display:inline-flex;align-items:center;min-height:3.25rem;padding:.75rem 1.5rem;border-radius:1.6rem 1.6rem 1.6rem 0;background:var(--red);color:var(--ivory);font-weight:700;font-size:1.0625rem;line-height:1.2;text-decoration:none}
 .btn:hover{background:var(--ink)}
-.about .btn{background:var(--ink)}.about .btn:hover{background:var(--red)}
+.about .btn{background:var(--ink)}.about .btn:hover{background:var(--red)}.about .btn.me{background:var(--red)}.about .btn.me:hover{background:var(--ink)}.btns{display:flex;flex-wrap:wrap;gap:.75rem}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .about{background:var(--ivory);padding:clamp(2.5rem,5vw,3.5rem) var(--pad);display:grid;grid-template-columns:auto 1fr;align-items:center;gap:1.75rem clamp(2rem,5vw,4rem)}
 .photo{width:13rem;height:13rem;border-radius:50%;display:block}
 h2{font-size:clamp(1.6rem,3vw,2rem);margin-bottom:.6rem}
-.about h2 a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:.18em}.about h2 a:hover{color:var(--red)}
 .about p{max-width:38rem;margin-bottom:1.4rem}
 .gift{background:var(--red);color:var(--ivory);padding:clamp(2.25rem,3.5vw,3rem) var(--pad);display:grid;align-items:center;gap:2rem 3rem;overflow:hidden}
 .gift>div>p{max-width:30rem;margin-bottom:1.4rem}
@@ -84,9 +83,10 @@ h2{font-size:clamp(1.6rem,3vw,2rem);margin-bottom:.6rem}
 <section class="about">
 <img class="photo" src="portrait.jpg" alt="Marcela Quintela" width="560" height="560">
 <div>
-<h2>Hi, I'm <a href="https://www.marcelaquintela.com/">Marcela</a>.</h2>
+<h2>Hi, I'm Marcela.</h2>
 <p>I've been working in B2B social for nearly a decade, first at Cisco and now leading social at a B2B SaaS company. Among other things, I'm dusting the boring off B2B social (one post at a time).</p>
-<a class="btn" href="https://www.linkedin.com/in/marcelaquintela" target="_blank" rel="noopener">Connect with me on LinkedIn</a>
+<div class="btns"><a class="btn me" href="https://www.marcelaquintela.com/">Get to know me</a>
+<a class="btn" href="https://www.linkedin.com/in/marcelaquintela" target="_blank" rel="noopener">Connect with me on LinkedIn</a></div>
 </div>
 </section>
 </body>
