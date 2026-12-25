@@ -75,6 +75,8 @@ footer nav{margin-top:1.25rem;display:grid;justify-items:start}
 footer a{display:inline-block;padding:.6rem 0}
 @media(max-width:47.99rem){.how{padding-bottom:0}.data{background:var(--nude);margin:2.5rem calc(var(--pad)*-1) 0;padding:2.25rem var(--pad) 2.5rem}.next{margin-top:0}.how .privacy{border-color:#c99a83}}
 h1 span{display:block;white-space:nowrap}h1 b{color:var(--nude)}
+#ask{position:fixed;inset:auto 0 0;z-index:9;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 1.25rem;padding:.6rem var(--pad);background:var(--ink);color:var(--ivory);border-top:1px solid var(--nude);font-size:.9375rem;line-height:1.35}
+#ask[hidden]{display:none}#ask button{min-height:2.75rem;padding:0 .35rem;background:none;border:0;color:var(--nude);font:700 .9375rem "DM Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 </style>
 </head>
 <body>
@@ -121,6 +123,7 @@ h1 span{display:block;white-space:nowrap}h1 b{color:var(--nude)}
 // Always downloads the latest version from GitHub. If that fails, the link opens the file on GitHub instead.
 document.getElementById('get').addEventListener('click',async e=>{
   e.preventDefault();const a=e.currentTarget;
+  if(window.gtag)gtag('event','wrapped_download');
   try{
     const r=await fetch('https://raw.githubusercontent.com/emqew/unofficial-linkedin-wrapped/main/Unofficial-LinkedIn-Wrapped.md');
     if(!r.ok)throw 0;
@@ -129,6 +132,26 @@ document.getElementById('get').addEventListener('click',async e=>{
     document.body.append(d);d.click();d.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
   }catch{location.href=a.href}
 });
+</script>
+<div id="ask" role="region" aria-label="Cookie choice" hidden><span>Can I count your visit with Google Analytics?</span><span><button type="button" data-a="yes">Sure</button> <button type="button" data-a="no">No thanks</button></span></div>
+<script>
+// Google Analytics loads only after someone taps "Sure".
+(()=>{
+  const id='G-4PNTF9PJ9K',k='wrapped-count',box=document.getElementById('ask');
+  const get=()=>{try{return localStorage.getItem(k)}catch{return null}};
+  const load=()=>{
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+    gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});
+    const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s);
+  };
+  const v=get();
+  if(v==='yes')load();else if(v!=='no')box.hidden=false;
+  box.addEventListener('click',e=>{
+    const a=e.target.dataset.a;if(!a)return;
+    try{localStorage.setItem(k,a)}catch{}
+    box.hidden=true;if(a==='yes')load();
+  });
+})();
 </script>
 </body>
 </html>
