@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<!-- TO RELEASE: change data-state="soon" to data-state="live" on the next line. -->
-<html lang="en" data-state="soon">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Unofficial LinkedIn Wrapped</title>
-<meta name="description" content="Your 2026 on LinkedIn, turned into a short set of funny cards by your own Claude or ChatGPT. Free, and not affiliated with LinkedIn.">
+<meta name="description" content="Your own Claude or ChatGPT turns your LinkedIn analytics into a short, funny recap of your 2026. Free, and not affiliated with LinkedIn.">
 <link rel="canonical" href="https://b2b-bnb.com/wrapped/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://b2b-bnb.com/wrapped/">
 <meta property="og:title" content="Your Unofficial LinkedIn Wrapped">
-<meta property="og:description" content="Your 2026 on LinkedIn, turned into a short set of funny cards by your own Claude or ChatGPT.">
+<meta property="og:description" content="Your own Claude or ChatGPT turns your LinkedIn analytics into a short, funny recap of your 2026.">
 <meta property="og:image" content="https://b2b-bnb.com/wrapped/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
@@ -20,144 +19,62 @@
 @font-face{font-family:Lora;src:url(fonts/lora-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{color-scheme:light;--red:#9F0202;--ivory:#F3F0E9;--nude:#EFC4AE;--ink:#121110}
+:root{color-scheme:light;--red:#9F0202;--ivory:#F3F0E9;--nude:#EFC4AE;--ink:#121110;--pad:max(5vw,1.25rem,calc((100vw - 62rem)/2))}
 *{box-sizing:border-box;min-width:0;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--ivory);color:var(--ink);font:400 1.0625rem/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
-h2{font-size:clamp(1.9rem,5vw,2.9rem)}
-img{display:block;max-width:100%;height:auto}
+body{background:var(--ink);color:var(--ink);font:400 1.0625rem/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Lora,Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
 a{color:inherit;text-underline-offset:.2em}
-section,footer{padding:clamp(3rem,8vw,5.5rem) max(5vw,1.25rem)}
-.in{max-width:68rem;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.75rem 1.5rem;border:0;border-radius:1.6rem 1.6rem 1.6rem 0;background:var(--red);color:var(--ivory);font:700 1.0625rem/1.2 "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:var(--ink)}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.small{font-size:.9375rem}
-[data-state=soon] .live,[data-state=live] .soon{display:none!important}
-
-.hero{background:var(--red);color:var(--ivory);padding-block:clamp(2.25rem,6vw,5rem)}
-.hero .in{display:grid;gap:2.25rem}
-h1{font-size:clamp(2.6rem,11.5vw,4.6rem);line-height:1.04;margin-bottom:1.1rem}
-.lead{font-size:clamp(1.125rem,2.6vw,1.3rem);line-height:1.45;max-width:32rem;margin-bottom:1.5rem}
-.hero .btn{background:var(--ivory);color:var(--ink)}
-.hero .btn:hover{background:var(--nude)}
-.hero .small{margin-top:1.1rem}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:start;max-width:34rem}
-.pair img{border:3px solid var(--ivory)}
-.pair img:last-child{margin-top:2.25rem}
-@media(min-width:52rem){.hero .in{grid-template-columns:1.05fr 1fr;align-items:center;gap:4rem}.pair{gap:1.5rem}}
-
-.voice{padding-inline:0}
-.voice .in{max-width:none;padding-inline:max(5vw,1.25rem,calc((100vw - 68rem)/2))}
-.dark{background:var(--ink);color:var(--ivory)}
-.nude{background:var(--nude)}
-.voice p{max-width:36rem;margin-top:.8rem}
-.row{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.75rem;padding:0 max(5vw,1.25rem,calc((100vw - 68rem)/2)) .75rem;scroll-padding-left:max(5vw,1.25rem,calc((100vw - 68rem)/2))}
-.row img{flex:none;width:min(74vw,19rem);scroll-snap-align:start}
-.dark .row img{outline:1px solid #3b3835}
-.nude .row img{outline:1px solid #d9a58b}
-
-ol{list-style:none;padding:0;margin-top:2.25rem;display:grid;gap:2.5rem}
-li h3{font-size:1.4rem;margin-bottom:.5rem}
-li p{max-width:32rem}
-li .btn{margin-top:1rem}
-@media(min-width:52rem){ol{grid-template-columns:repeat(3,1fr);gap:2.5rem}li{display:flex;flex-direction:column;align-items:flex-start}li .btn,li .say{margin-top:auto}li p{margin-bottom:1.25rem}}
-.say{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1rem}
-.say q{quotes:none;background:#fff;padding:.8rem 1.2rem;border-radius:1.5rem 1.5rem 1.5rem 0;font-weight:700}
-.say .btn{margin:0}
-.note{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid #cfc9bd;max-width:44rem}
-
-.reads{background:var(--red);color:var(--ivory)}
-.reads .in{display:grid;gap:1.25rem}
-@media(min-width:52rem){.reads .in{grid-template-columns:1fr 1.4fr;gap:4rem}}
-.reads p+p{margin-top:1rem}
-
-.who{background:var(--nude);padding-bottom:0}
-.who .in{display:grid;gap:2rem}
-.who p{margin:1rem 0 1.5rem;max-width:34rem}
-.who .links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center}
-.who .links a:last-child{font-weight:700;padding:.75rem 0}
-.who img{width:min(20rem,78vw);justify-self:center;align-self:end}
-@media(min-width:52rem){.who .in{grid-template-columns:1.3fr 1fr;align-items:center}.who .t{padding-bottom:5rem}}
-
-footer{background:var(--ink);color:var(--ivory);padding-block:2.25rem}
-footer .in{display:flex;flex-wrap:wrap;gap:1.5rem 2rem;align-items:center}
-footer img{width:5rem}
-footer p{max-width:34rem}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.btn{display:inline-flex;align-items:center;min-height:3.25rem;padding:.75rem 1.5rem;border:0;border-radius:1.6rem 1.6rem 1.6rem 0;background:var(--red);color:var(--ivory);font:700 1.0625rem/1.2 "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--ink)}
+.hero{background:var(--red);color:var(--ivory);padding:clamp(3rem,9vw,6rem) var(--pad)}
+h1{font-size:clamp(2.7rem,12vw,5.25rem);max-width:11ch}
+.hero p{font-size:clamp(1.125rem,2.6vw,1.35rem);line-height:1.45;max-width:30rem;margin:1.25rem 0 1.75rem}
+.hero .btn{background:var(--ivory);color:var(--ink)}.hero .btn:hover{background:var(--nude)}
+.voices{display:grid}
+.voices div{padding:clamp(2.25rem,6vw,4rem) max(5vw,1.25rem)}
+.voices div:first-child{background:var(--ink);color:var(--ivory)}
+.voices div:last-child{background:var(--nude)}
+h2{font-size:1.5rem;margin-bottom:1.1rem}
+.voices p{width:fit-content;background:var(--ivory);color:var(--ink);font-weight:700;padding:.7rem 1.15rem;border-radius:1.4rem 1.4rem 1.4rem 0;margin-top:.5rem}
+@media(min-width:48rem){.voices{grid-template-columns:1fr 1fr}.voices div:first-child{padding-left:var(--pad)}.voices div:last-child{padding-right:var(--pad)}}
+.how{background:var(--ivory);padding:clamp(2.5rem,7vw,4.5rem) var(--pad)}
+.two{display:grid;gap:2.25rem;margin-bottom:3.25rem}
+h3{font:700 1.125rem/1.3 "DM Sans",system-ui,sans-serif;margin-bottom:.35rem}
+.how p{max-width:38rem;margin-bottom:1rem}
+.how .small{margin:1.75rem 0 0;font-size:.9375rem}
+@media(min-width:48rem){.two{grid-template-columns:1fr 1fr;gap:4rem}.two>div{display:flex;flex-direction:column;align-items:flex-start}.two .btn{margin-top:auto}}
+footer{color:var(--ivory);padding:1.75rem var(--pad);font-size:.9375rem;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center}
+footer a{display:inline-block;padding:.6rem 0}
 </style>
 </head>
 <body>
 <main>
-<section class="hero"><div class="in">
-<div>
+<section class="hero" id="top">
 <h1>Your Unofficial LinkedIn Wrapped</h1>
-<p class="lead">Your 2026 on LinkedIn, turned into a short set of funny cards by your own Claude or ChatGPT. It's free, and you choose who delivers the news.</p>
-<a class="btn live" href="#make">Make your own</a>
-<div class="soon">
-<p class="lead"><strong>It's almost ready.</strong> Subscribe to the newsletter and it'll come to you as soon as it's out.</p>
-<a class="btn" href="https://newsletter.b2b-bnb.com">Get it in the newsletter</a>
-</div>
-<p class="small">Made by Marcela Quintela. Not affiliated with LinkedIn.</p>
-</div>
-<div class="pair">
-<img src="cards/sarcastic-recap.webp" width="810" height="1013" alt="Sample recap card from The Sarcastic One: 74,300 impressions in March. In closing, it was a very good March.">
-<img src="cards/hype_friend-recap.webp" width="810" height="1013" alt="Sample recap card from The Hype Friend: 74,300 impressions in March. 2026 had a headliner and it was march.">
-</div>
-</div></section>
-
-<section class="voice dark">
-<div class="in"><h2>The Sarcastic One</h2>
-<p>Reads your numbers with a perfectly straight face and has serious reservations about LinkedIn, but none about you.</p></div>
-<div class="row" tabindex="0" role="group" aria-label="Sample cards from The Sarcastic One">
-<img src="cards/sarcastic-numbers.webp" width="810" height="1013" alt="79,766 impressions. An impression means it appeared on a screen. Reading it was optional.">
-<img src="cards/sarcastic-posts.webp" width="810" height="1013" loading="lazy" alt="Top five posts. First place won by 145 impressions. Second place has requested a recount.">
-<img src="cards/sarcastic-month.webp" width="810" height="1013" loading="lazy" alt="March delivered 74,300 impressions. The other months were there for moral support.">
-</div>
+<p>Your own Claude or ChatGPT turns your LinkedIn analytics into a short, funny recap of your 2026.</p>
+<a class="btn" href="#how">Get yours</a>
 </section>
-
-<section class="voice nude">
-<div class="in"><h2>The Hype Friend</h2>
-<p>Makes an event out of every single number, and knows perfectly well that it's too much.</p></div>
-<div class="row" tabindex="0" role="group" aria-label="Sample cards from The Hype Friend">
-<img src="cards/hype_friend-numbers.webp" width="810" height="1013" loading="lazy" alt="79,766 impressions. i need to sit down. I WAS ALREADY SITTING DOWN.">
-<img src="cards/hype_friend-posts.webp" width="810" height="1013" loading="lazy" alt="Top five posts. 145 impressions between first and second?? I NEED THE SLOW-MOTION REPLAY.">
-<img src="cards/hype_friend-month.webp" width="810" height="1013" loading="lazy" alt="march got you 74,300 impressions. the other months are the opening act now. MARCH HAS ITS OWN DRESSING ROOM.">
-</div>
-<div class="in"><p class="small">These cards belong to a made-up person, who did post day 39 of a 30 day challenge. Yours come as a PDF of up to eight cards you can post on LinkedIn, plus a recap image to share on its own.</p></div>
+<section class="voices" aria-label="Choose who tells you">
+<div><h2>The Sarcastic One</h2><p>I've seen your numbers.</p><p>You may want to sit down.</p></div>
+<div><h2>The Hype Friend</h2><p>i've seen your numbers??</p><p>I'M ALREADY STANDING</p></div>
 </section>
-
-<section id="make" class="live"><div class="in">
-<h2>Three steps, phone included</h2>
-<ol>
-<li><h3>Export your year</h3><p>Open your LinkedIn analytics, choose "Past 365 days" and export the file.</p>
-<a class="btn" href="https://www.linkedin.com/analytics/creator/content/" target="_blank" rel="noopener">Open my LinkedIn analytics</a></li>
-<li><h3>Get the Wrapped file</h3><p>It holds the instructions and everything your AI needs to draw the cards.</p>
-<!-- TO SWAP THE KIT: replace files/LinkedIn-Wrapped.md, keeping the same name. -->
-<a class="btn" href="files/LinkedIn-Wrapped.md" download>Download the Wrapped file</a></li>
-<li><h3>Hand both to your AI</h3><p>Attach the two files to a new chat in Claude or ChatGPT and send the line below. It'll ask which voice you want, then get to work.</p>
-<div class="say"><q id="line">What's my Wrapped?</q><button class="btn" id="copy" type="button">Copy</button></div></li>
-</ol>
-<p class="note small">Your cards arrive as a surprise, so have a look before you post them. And export early in January, cause LinkedIn only goes back 365 days and each day you wait drops one from the start of 2026.</p>
-</div></section>
-
-<section class="reads"><div class="in">
-<h2>What it reads</h2>
-<div><p>Only your analytics export: impressions, engagements, new followers, top posts and general audience data. It doesn't need your messages, your connections or your password.</p>
-<p>Your file goes to the AI you choose, under that account's privacy settings. Nothing is sent to this website or to Marcela.</p></div>
-</div></section>
-
-<section class="who"><div class="in">
-<div class="t"><h2>Hi, I'm Marcela</h2>
-<p>I've spent nearly a decade in B2B social, and I write B2B (but not boring), a newsletter with news, research and interesting finds for B2B social marketers. This started as a gift for its readers, but you're welcome to it too.</p>
-<div class="links"><a class="btn" href="https://newsletter.b2b-bnb.com">Read the newsletter</a><a href="https://www.linkedin.com/in/marcelaquintela" target="_blank" rel="noopener">Find me on LinkedIn</a></div></div>
-<img src="marcela.webp" width="760" height="733" loading="lazy" alt="Marcela Quintela, smiling, in a dark pinstripe blazer">
-</div></section>
+<section class="how" id="how">
+<h2>First, get your data</h2>
+<div class="two">
+<div><h3>For the short version</h3>
+<p>Your analytics export, for how your posts did. Choose "Past 365 days", then Export.</p>
+<a class="btn" href="https://www.linkedin.com/analytics/creator/content/" target="_blank" rel="noopener">Open LinkedIn analytics</a></div>
+<div><h3>For the long version</h3>
+<p>Add your full data archive, for what you got up to and who LinkedIn thinks you are. Request the larger download and LinkedIn emails it within 24 hours.</p>
+<a class="btn" href="https://www.linkedin.com/mypreferences/d/download-my-data" target="_blank" rel="noopener">Request my archive</a></div>
+</div>
+<h2>Then, ask for your Wrapped</h2>
+<p>Get the Wrapped file from GitHub, attach it with your data to a new chat in Claude or ChatGPT, and ask "What's my Wrapped?"</p>
+<a class="btn" href="https://github.com/emqew/unofficial-linkedin-wrapped">Get the file on GitHub</a>
+<p class="small">Nothing is sent to this page. The archive also holds things like your messages, which the Wrapped leaves unopened, but they do get uploaded to your AI along with the rest.</p>
+</section>
 </main>
-<footer><div class="in"><img src="mq.svg" width="1166" height="586" alt="MQ monogram"><p class="small">Unofficial in every sense. Not affiliated with, endorsed by or connected to LinkedIn.</p></div></footer>
-<script>
-document.getElementById('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(document.getElementById('line').textContent);b.textContent='Copied'}catch{b.textContent='Select and copy it'}setTimeout(()=>b.textContent='Copy',2000)};
-</script>
+<footer><span>Made by Marcela Quintela. Not affiliated with LinkedIn.</span><span><a href="https://www.linkedin.com/in/marcelaquintela" target="_blank" rel="noopener">LinkedIn</a>&emsp;<a href="https://newsletter.b2b-bnb.com">Newsletter</a>&emsp;<a href="https://github.com/emqew/unofficial-linkedin-wrapped">GitHub</a></span></footer>
 </body>
 </html>
